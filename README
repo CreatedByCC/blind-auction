@@ -1,6 +1,6 @@
 ![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python)
 ![MIT License](https://img.shields.io/badge/License-MIT-green)
-![100 Days of Code](https://img.shields.io/badge/100DaysOfCode-Day%208-orange)
+![100 Days of Code](https://img.shields.io/badge/100DaysOfCode-Day%209-orange)
 
 # 🏷️ Blind Auction
 This project is a simple **blind auction** program built in Python. Multiple users can enter their name and bid, and the program determines the highest bidder at the end. It uses loops, dictionaries, and basic input handling — a great exercise in control flow and data structures.
